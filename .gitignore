@@ -1,0 +1,26 @@
+# Build artifacts
+Build/
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+.mtb/
+.mtbpath
+.cy/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.bak
